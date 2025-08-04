@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="50px" />
 
-# 👋 Hi, I'm Muntaka Tasnim Rahman!
+
+#  Hi, I'm Muntaka Tasnim Rahman!
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&center=true&vCenter=true&multiline=true&width=700&height=80&lines=CS+Student+%F0%9F%8E%93;Web+Developer+%F0%9F%92%BB;Always+learning+and+building+%F0%9F%9B%A0%EF%B8%8F;Welcome+to+my+profile!+%F0%9F%8C%9F" alt="Typing SVG" />
